@@ -1,0 +1,30 @@
+# ==========================================
+# CORE DATA MANIPULATION & NOTEBOOK ENVIRONMENT
+# ==========================================
+jupyter
+pandas
+numpy
+
+# ==========================================
+# CLASSICAL MACHINE LEARNING & PREPROCESSING (Phase 1 & 2)
+# ==========================================
+scikit-learn
+xgboost
+
+# ==========================================
+# HYPERPARAMETER OPTIMIZATION
+# ==========================================
+optuna
+
+# ==========================================
+# DEEP LEARNING (Phase 3)
+# ==========================================
+torch
+pytorch-tabnet
+skorch
+
+# ==========================================
+# VISUALIZATION (Phase 4)
+# ==========================================
+matplotlib
+seaborn
