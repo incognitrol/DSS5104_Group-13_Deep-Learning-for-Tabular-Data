@@ -30,7 +30,7 @@ This repository contains a comprehensive empirical benchmark comparing classical
 All code is developed in Python using Jupyter Notebooks. To reproduce these experiments:
 
 1. Clone the repository.
-2. Ensure you have the required libraries installed (e.g., `pandas`, `scikit-learn`, `xgboost`, `pytorch`, `pytorch-tabnet`, `optuna`).
+2. Install the required dependencies using the `requirements.txt` file by inputting `pip install -r requirements.txt`
 3. Run the notebooks sequentially from `01` to `04`.
 
 **Note on the Porto Seguro Dataset:** Due to GitHub's file size constraints, the raw `ps_train.csv` (115MB) has been compressed into `ps_train.csv.zip` (26MB). Notebook 01 utilizes Pandas' native decompression capabilities (`pd.read_csv('ps_train.csv.zip')`) to read the file directly into memory without requiring manual extraction.

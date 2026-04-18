@@ -1,30 +1,22 @@
-# ==========================================
-# CORE DATA MANIPULATION & NOTEBOOK ENVIRONMENT
-# ==========================================
-jupyter
+# Data Manipulation & OS
 pandas
 numpy
+os-sys
 
-# ==========================================
-# CLASSICAL MACHINE LEARNING & PREPROCESSING (Phase 1 & 2)
-# ==========================================
+# Machine Learning & Optimization
 scikit-learn
 xgboost
-
-# ==========================================
-# HYPERPARAMETER OPTIMIZATION
-# ==========================================
 optuna
 
-# ==========================================
-# DEEP LEARNING (Phase 3)
-# ==========================================
+# Deep Learning
 torch
 pytorch-tabnet
-skorch
 
-# ==========================================
-# VISUALIZATION (Phase 4)
-# ==========================================
+# Visualization & Progress
 matplotlib
 seaborn
+tqdm
+
+# Jupyter Support
+ipykernel
+ipywidgets
