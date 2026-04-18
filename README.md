@@ -22,8 +22,11 @@ This repository contains a comprehensive empirical benchmark comparing classical
 ├── 03_deep_learning_models_v2.ipynb
 ├── 04_evaluation_and_viz.ipynb
 ├── ps_train.csv.zip           # Compressed Porto Seguro training data
+├── adult.data.csv             # Adult Income dataset
+├── adult.test                 # Adult Income dataset
 ├── master_results_ledger.csv  # Aggregated metrics across all experiments
-└── README.md                  # Project documentation
+├── README.md                  # Project documentation
+└── requirements.txt           # Required dependencies 
 ```
 
 ## Setup & Installation
