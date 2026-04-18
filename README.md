@@ -24,6 +24,7 @@ This repository contains a comprehensive empirical benchmark comparing classical
 ├── ps_train.csv.zip           # Compressed Porto Seguro training data
 ├── master_results_ledger.csv  # Aggregated metrics across all experiments
 └── README.md                  # Project documentation
+```
 
 ## Setup & Installation
 All code is developed in Python using Jupyter Notebooks. To reproduce these experiments:
